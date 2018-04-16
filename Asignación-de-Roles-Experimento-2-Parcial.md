@@ -1,0 +1,8 @@
+Actividad | Descripción | Responsable
+----------|-------------|------------
+Resolver y corregir pendientes del experimento 1 final correspondientes al microcontrolador | Existen algunos pendientes por resolver con respecto a las funcionalidades del microcontrolador del experimento 1 final | Juan Camilo y David
+Resolver y corregir pendientes de REST del experimento 1 final | Existen casos de uso pendientes por implementar en el REST de la entrega anterior | Esteban
+Resolver y corregir pendientes de programa P del experimento 1 final | No se desarrolló la distinción entre Speed y Batch del programa p para la entrega anterior | Nicolas
+Desarrollo de elementos de microcontrolador de la arquitectura de software para el experimento 2 intermedio | Para esta entrega se deben implementar mecanismos a nivel de código para que el microcontrolador quede como un suscriptor de un tópico para recibir contraseñas nuevas, entre otras funciones | Juan Camilo y David
+Desarrollo de elementos de REST de la arquitectura de software para el experimento 2 intermedio | Se debe implementar la gestión de contraseñas para cada tipo de usuario existente | Esteban
+Desarrollo de elementos del Programa P de la arquitectura de software para el experimento 2 intermedio | Una extensión del programa P debe encargarse de la comunicación entre el usuario final y el microcontrolador para la creación de nuevas contraseñas. | Nicolas
